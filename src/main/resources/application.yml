@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: supervisor
+  web:
+    locale: en_US
+    locale-resolver: fixed
+
+server:
+  port: 8080
+
